@@ -1,0 +1,21 @@
+For Windows 7 to 11...
+
+Extract "trdos386_mp3play_qemu.zip" to a new folder/directory
+and then extract "hd32mp3.zip" ('HD32MP3.IMG' disk image file) to
+same directory/folder.
+
+Click/run  "trdos386cboot_mp3.cmd" or "trdos386cboot2_mp3.cmd"
+command file to start qemu with preconfigured parameters.
+
+After TRDOS 386 has been started ..
+
+Change directory to mp3 ('cd mp3') then
+use 'dir' command ([trdos] c:/> dir') to see files in the directory.
+
+For example: run "MP3PLAY9.PRG" by writing it's name and mp3 file name
+as it's argument..
+
+"[TRDOS] C:/MP3/> MP3PLAY9 KVP.MP3 NICKTC.MP3"
+
+
+Erdogan Tan- February 2026
