@@ -9,8 +9,8 @@ command file to start qemu with preconfigured parameters.
 
 After TRDOS 386 has been started ..
 
-Change directory to mp3 ('cd mp3') then
-use 'dir' command ([trdos] c:/> dir') to see files in the directory.
+Change directory to "mp3" ('cd mp3') then
+use 'dir' command ('[TRDOS] C:/> dir') to see files in the directory.
 
 For example: run "MP3PLAY9.PRG" by writing it's name and mp3 file name
 as it's argument..
